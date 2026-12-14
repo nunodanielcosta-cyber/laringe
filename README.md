@@ -2,6 +2,8 @@
 
 <img src="assets/logo.svg" width="96" alt="Logótipo Glote">
 
+![Ecrãs da Glote](docs/screens.png)
+
 Aplicação web progressiva (PWA) de **laringologia, voz e deglutição**, pensada para o telemóvel.
 Funciona offline, instala-se no ecrã inicial e guarda todos os dados **apenas no dispositivo**.
 
