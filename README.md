@@ -51,8 +51,19 @@ python3 -m http.server 8080
 # abrir http://localhost:8080
 ```
 
-O microfone exige **HTTPS** (ou `localhost`). Para usar no telemóvel, publique a pasta num serviço com HTTPS
-(GitHub Pages, Netlify, Cloudflare Pages…) e use "Adicionar ao ecrã principal".
+O microfone exige **HTTPS** (ou `localhost`). Para usar no telemóvel, publique num serviço com HTTPS
+e use "Adicionar ao ecrã principal".
+
+### Publicação no GitHub Pages
+
+O workflow `.github/workflows/pages.yml` publica a app automaticamente a cada push para `main`
+(ou manualmente em *Actions → Publicar no GitHub Pages → Run workflow*).
+
+Configuração única:
+1. *Settings → Pages → Build and deployment → Source*: **GitHub Actions**.
+2. Repositórios privados só têm Pages com GitHub Pro/Team/Enterprise; caso contrário, torne o repositório público.
+
+A app fica em `https://<utilizador>.github.io/laringe/`.
 
 ## Estrutura
 
