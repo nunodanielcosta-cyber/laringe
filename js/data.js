@@ -11,6 +11,7 @@ export const QUESTIONNAIRES = {
     desc: 'Impacto da voz na vida diária, social e emocional.',
     instr: 'Indique com que frequência vive cada uma das situações seguintes.',
     ref: 'Rosen CA et al., Laryngoscope 2004.',
+    translation: { validated: false, note: 'Tradução de trabalho. Existe versão portuguesa europeia validada do VHI-10 (Centro Hospitalar Universitário do Porto, J Voice) — substituir pelo texto oficial antes de uso clínico.' },
     options: [
       { v: 0, label: 'Nunca' },
       { v: 1, label: 'Quase nunca' },
@@ -48,6 +49,7 @@ export const QUESTIONNAIRES = {
     desc: 'Sintomas sugestivos de refluxo laringofaríngeo.',
     instr: 'No último mês, quanto é que cada um destes problemas o(a) afetou?',
     ref: 'Belafsky PC et al., J Voice 2002.',
+    translation: { validated: false, note: 'Tradução de trabalho. Não há, até ao momento, validação publicada do RSI para o português europeu (existe a do RSS-12).' },
     options: [
       { v: 0, label: 'Sem problema' },
       { v: 1, label: '1' },
@@ -86,6 +88,7 @@ export const QUESTIONNAIRES = {
     desc: 'Rastreio de disfagia e risco de aspiração.',
     instr: 'Até que ponto cada uma das seguintes situações é um problema para si?',
     ref: 'Belafsky PC et al., Ann Otol Rhinol Laryngol 2008.',
+    translation: { validated: true, note: 'Itens da adaptação portuguesa europeia com estudo de validação preliminar: Queirós A, Moreira S, Silva A, Costa R, Lains J. Rev Soc Port Med Fís Reabil 2013;24(2). Versão de referência: P-EAT-10, Nogueira DS et al., Dysphagia 2015;30:511–520. EAT-10 © Nestlé Health Science.' },
     options: [
       { v: 0, label: 'Sem problema' },
       { v: 1, label: '1' },
@@ -95,16 +98,16 @@ export const QUESTIONNAIRES = {
     ],
     scale: true,
     items: [
-      'O meu problema de deglutição fez-me perder peso.',
-      'O meu problema de deglutição interfere com a minha capacidade de comer fora.',
-      'Engolir líquidos exige um esforço extra.',
-      'Engolir sólidos exige um esforço extra.',
-      'Engolir comprimidos exige um esforço extra.',
+      'O meu problema de engolir fez-me perder peso.',
+      'O meu problema de engolir interfere com o ir comer fora.',
+      'Engolir líquidos exige um esforço maior.',
+      'Engolir sólidos exige um esforço maior.',
+      'Engolir comprimidos exige um esforço maior.',
       'Engolir é doloroso.',
-      'O prazer de comer é afetado pela minha deglutição.',
-      'Quando engulo, a comida fica presa na garganta.',
+      'O prazer de comer é afetado pelas minhas dificuldades em engolir.',
+      'Quando engulo a comida fica presa na minha garganta.',
       'Tusso quando como.',
-      'Engolir causa-me stress.',
+      'Engolir causa-me stresse.',
     ],
     max: 40,
     interpret(s) {

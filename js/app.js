@@ -496,6 +496,7 @@ function renderQuestionnaire(id) {
     </div>
     <p class="upper" style="margin-top:26px">${q.name} · ${q.full}</p>
     <p class="muted small" style="margin-top:6px">${q.instr}</p>
+    ${q.translation && !q.translation.validated ? `<p class="tiny" style="margin-top:6px;color:var(--amber)">Tradução não validada</p>` : ''}
     <h2 class="question" key="${i}">${esc(q.items[i])}</h2>
     ${opts}
     <div class="row" style="justify-content:space-between;margin-top:22px">
@@ -510,7 +511,7 @@ function renderQResult(q, rec) {
     <p class="upper" style="text-align:center">${q.name} · ${q.full}</p>
     ${ring(rec.score, q.max)}
     <div style="text-align:center"><span class="pill ${it.level}" style="font-size:14px;padding:8px 14px"><span class="dot ${it.level}"></span>${it.label}</span></div>
-    <div class="card" style="margin-top:20px"><p style="line-height:1.5;font-size:14.5px">${it.text}</p>${q.cutoff != null ? `<p class="muted small" style="margin-top:10px">Ponto de corte: ${q.id === 'eat10' ? '≥ ' + q.cutoff : '> ' + q.cutoff}. ${q.ref}</p>` : ''}</div>
+    <div class="card" style="margin-top:20px"><p style="line-height:1.5;font-size:14.5px">${it.text}</p>${q.cutoff != null ? `<p class="muted small" style="margin-top:10px">Ponto de corte: ${q.id === 'eat10' ? '≥ ' + q.cutoff : '> ' + q.cutoff}. ${q.ref}</p>` : ''}${q.translation ? `<p class="small" style="margin-top:8px;color:${q.translation.validated ? 'var(--muted)' : 'var(--amber)'}">${q.translation.note}</p>` : ''}</div>
     <div class="card" style="margin-top:12px">
       <div class="upper" style="margin-bottom:8px">Respostas</div>
       ${q.items.map((t, k) => `<div class="row" style="padding:8px 0;border-bottom:1px solid var(--border);align-items:flex-start"><span class="muted small" style="flex:1;line-height:1.4">${k + 1}. ${esc(t)}</span><b style="min-width:20px;text-align:right">${rec.answers[k]}</b></div>`).join('')}
