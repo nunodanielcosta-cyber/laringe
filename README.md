@@ -28,6 +28,14 @@ Funciona offline, instala-se no ecrã inicial e guarda todos os dados **apenas n
 | **GRBAS** — escala perceptiva (clínico) | 5 (0–3) | G ≥ 1 |
 
 Fluxo pergunta-a-pergunta, resultado com interpretação e histórico com tendência.
+
+**Estado das traduções** (indicado na app em cada questionário):
+- **EAT-10** — itens da adaptação portuguesa europeia (Queirós et al., *Rev Soc Port Med Fís Reabil* 2013;24(2)).
+  Versão de referência validada: P-EAT-10 (Nogueira et al., *Dysphagia* 2015;30:511–520). EAT-10 © Nestlé Health Science.
+- **VHI-10** — tradução de trabalho. Existe versão portuguesa europeia validada (CHU Porto, *J Voice*);
+  o texto oficial deve substituir a tradução atual em `js/data.js` antes de uso clínico.
+- **RSI** — tradução de trabalho. Não há validação publicada para o português europeu
+  (o RSS-12 tem: *J Voice* 2023).
 No GRBAS é possível ouvir a última gravação feita na app.
 
 ### 💪 Biblioteca de terapia
